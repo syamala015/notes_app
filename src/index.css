@@ -1,0 +1,46 @@
+.tit{
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  color: black;
+}
+.cont{
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: center;
+  color:black;
+}
+.text-center {
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.container1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 20px;
+}
+.p-inputtext p-component{
+    width: 300px;   
+    height: 40px;
+    font-size: 1.2rem;
+    padding: 10px;
+    border: 1px solid #1e0202;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0,
+  0, 0.1);
+  text-align: center;
+}
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #d5d1d3; /* Light background */
+}
